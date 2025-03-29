@@ -1,0 +1,6 @@
+--resource
+D:/projects/qtcreator/MyChartApp/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/.qt/rcc/qmake_MyChartApp.qrc
+--resource
+D:/projects/qtcreator/MyChartApp/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug/.qt/rcc/appMyChartApp_raw_qml_0.qrc
+/qt/qml/MyChartApp/Main.qml
+/qt/qml/MyChartApp/WaterfallChart.qml

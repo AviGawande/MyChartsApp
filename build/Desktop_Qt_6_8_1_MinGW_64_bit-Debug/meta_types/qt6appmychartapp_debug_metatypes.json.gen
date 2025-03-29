@@ -1,0 +1,108 @@
+[
+    {
+        "classes": [
+            {
+                "className": "DataModel",
+                "lineNumber": 12,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "name": "startSimulation",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "name": "stopSimulation",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "msec",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 5,
+                        "name": "setRefreshRate",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "maxSignals",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 6,
+                        "name": "setMaxSignals",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "scale",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 7,
+                        "name": "setTimeScale",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "DataModel",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "data",
+                                "type": "QVariantList"
+                            },
+                            {
+                                "name": "timestamp",
+                                "type": "qint64"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "dataChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "scale",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 1,
+                        "name": "timeScaleChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 2,
+                        "name": "generateData",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "datamodel.h",
+        "outputRevision": 68
+    }
+]

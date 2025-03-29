@@ -1,0 +1,187 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-198f7fdd0a284a9b27b2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "MyChartApp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-96f4946a6404b5e66202.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-9b8d2d19de2a38329c9b.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-7e962b3973ea0ae7e843.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-e70a48387b5be4d42e80.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-1102eb9fb1329c87edfb.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp-Debug-634b0fa14e07329cfd71.json",
+					"name" : "appMyChartApp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_autogen-Debug-a91b9e83a27c73e40d51.json",
+					"name" : "appMyChartApp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_autogen_timestamp_deps-Debug-4c0efd0b1749011b1a1b.json",
+					"name" : "appMyChartApp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_qmlimportscan-Debug-667d9202f91b61ed5a51.json",
+					"name" : "appMyChartApp_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_qmllint-Debug-ea0aceb491db20016225.json",
+					"name" : "appMyChartApp_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_qmllint_json-Debug-41e07767ba8cd69dfcf1.json",
+					"name" : "appMyChartApp_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_qmllint_module-Debug-b44eb2c6d170ab25863d.json",
+					"name" : "appMyChartApp_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_qmltyperegistration-Debug-2a72c5bbcd35e876f009.json",
+					"name" : "appMyChartApp_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMyChartApp_tooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMyChartApp_tooling-Debug-f74ca52872bd0caeef59.json",
+					"name" : "appMyChartApp_tooling",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appMyChartApp_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appMyChartApp_aotstats_target-Debug-432abcdf8c6ee77d30ca.json",
+					"name" : "module_appMyChartApp_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/projects/qtcreator/MyChartApp/build/Desktop_Qt_6_8_1_MinGW_64_bit-Debug",
+		"source" : "D:/projects/qtcreator/MyChartApp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

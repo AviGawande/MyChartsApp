@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/MyChartApp/">
+    <file alias="Main.qml">D:/projects/qtcreator/MyChartApp/Main.qml</file>
+    <file alias="WaterfallChart.qml">D:/projects/qtcreator/MyChartApp/WaterfallChart.qml</file>
+    <file alias="qml.qrc">D:/projects/qtcreator/MyChartApp/qml.qrc</file>
+  </qresource>
+</RCC>
+

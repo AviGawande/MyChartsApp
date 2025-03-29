@@ -1,0 +1,6 @@
+module MyChartApp
+typeinfo appMyChartApp.qmltypes
+prefer :/qt/qml/MyChartApp/
+Main 1.0 Main.qml
+WaterfallChart 1.0 WaterfallChart.qml
+
