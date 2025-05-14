@@ -16,7 +16,7 @@ int main(int argc, char *argv[])
     engine.rootContext()->setContextProperty("dataModel", &dataModel);
 
     // Load the QML file from a direct path
-    const QUrl url(QStringLiteral("file:///D:/projects/qtcreator/MyChartApp/Main.qml"));
+    const QUrl url(QStringLiteral("file:///D:/projects/qtcreator/WaterFall/Main.qml"));
 
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,
                      &app, [url](QObject *obj, const QUrl &objUrl) {

@@ -43,3 +43,5 @@ install(TARGETS appMyChartApp
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
+add_subdirectory(RealChartAppTest)
+add_subdirectory(WaterFallTest)
